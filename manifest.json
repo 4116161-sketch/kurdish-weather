@@ -1,0 +1,19 @@
+{
+  "name": "کەش و هەوا",
+  "short_name": "کەش و هەوا",
+  "description": "بەرنامەی کەشوهەوای کوردی",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ECEBE6",
+  "theme_color": "#1572B6",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
